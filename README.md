@@ -1,1 +1,8 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/h3htlUWE)
+Second project of AdaTechSchool
+3 weeks in
+Manipulation of json file with js script using node
+
+Bonus is for creation of missing stuff from JSON
+Need some testing with Different type of json files.
+Some with more keys inside. 
+Some written with flaws to see if my scripts doesn t break if json got null or unspecified value.
